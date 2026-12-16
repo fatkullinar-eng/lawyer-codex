@@ -399,6 +399,20 @@ dialog.privacy::backdrop{background:rgba(8,24,19,.62)}
 .privacy-note{border-left:3px solid var(--e);padding-left:14px;color:#5b4038}
 .privacy-date{margin-top:22px;color:#5b6b64;font-size:14px}
 @media(max-width:600px){.privacy-head{display:block;position:relative;padding:14px 16px}.privacy-head h2{font-size:20px;padding-right:48px;overflow-wrap:normal}.privacy-close{position:absolute;top:8px;right:8px;width:40px;height:40px;padding:0;font-size:0;display:grid;place-items:center}.privacy-close::before{content:"×";font:400 26px/1 "Golos Text",Arial,sans-serif}.privacy-body{padding:14px 16px 22px}}
+
+@media(max-width:767px){
+.hero.wrap{display:block;position:relative;padding:30px 0 34px;background:#0d170f;overflow:hidden}
+.hero.wrap>div{width:min(calc(100% - 40px),510px);position:relative;z-index:1;margin:auto}
+.hero.wrap img{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;margin:0;object-fit:cover;object-position:78% 20%;border-radius:0;mask-image:none;z-index:-2}
+.hero.wrap::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(9,22,15,.9) 0%,rgba(9,22,15,.72) 45%,rgba(9,22,15,.55) 75%,rgba(9,22,15,.42) 100%),linear-gradient(90deg,rgba(9,22,15,.68) 0%,rgba(9,22,15,.12) 68%,rgba(9,22,15,0) 100%)}
+}
+
+@media(max-width:380px){
+.hero.wrap{padding:20px 0 24px}
+.hero #title{font-size:clamp(28px,8.4vw,34px);margin:14px 0}
+.hero .demo{margin:14px 0 12px}
+.hero.wrap .practice{margin-top:22px;padding-top:16px}
+}
 </style></head><body id="top">
 <a class="skip" href="#main">К содержанию</a>
 <header><div class="wrap head">
